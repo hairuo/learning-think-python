@@ -1,5 +1,7 @@
 Learning Notes on book "Think Python: How to Think Like a Computer Scientist" by A. B. Downey, 2024 version.
 
+https://github.com/AllenDowney/ThinkPython
+
 
 References:
 - [Jupyter Notebook Complete Beginner Guide - From Jupyter to Jupyterlab, Google Colab and Kaggle!](https://youtu.be/5pf0_bpNbkw?si=vNbraOHh1r6Pik6-)
