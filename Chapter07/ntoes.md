@@ -1,0 +1,11 @@
+## Glossary
+- loop variable: A variable defined in the header of a for loop. 
+- file object: An object that represents an open file and keeps track of which parts of  the file have been read or written. 
+- method: A function associated with an object and called using the dot operator.  
+- update: An assignment statement that gives a new value to a variable that already  exists, rather than creating a new variable. 
+- initialize: Create a new variable and give it a value. increment: Increase the value of a variable. 
+- decrement: Decrease the value of a variable.  
+- counter: A variable used to count something, usually initialized to zero and then incremented.  
+- linear search: A computational pattern that searches through a sequence of elements  and stops when it finds what it is looking for. 
+- pass: If a test runs and the result is as expected, the test passes. 
+- fail: If a test runs and the result is not as expected, the test fails.
